@@ -1,5 +1,5 @@
 # Reuse upstream binaries: compiling OpenThread exhausts a 2 GB Pi.
-FROM ghcr.io/home-assistant/app-openthread-border-router:3.4.0@sha256:d2fd3bd186c51a967e9222a6a903308b6b93455c5e093f5a0adfb76c01b94b23
+FROM ghcr.io/home-assistant/app-openthread-border-router:3.5.0@sha256:33926d73d2c6aab2829f8de88df4c84d5d0a3fa88fbfe73587db65f134fe37ce
 RUN test "$(dpkg --print-architecture)" = arm64 \
     && apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl bzip2 libatomic1 \
